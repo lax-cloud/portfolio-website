@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lumi Portfolio</title>
+</head>
+<body>
+    <h1>Hello, I am Lumi 🚀</h1>
+    <p>I am learning Cloud & Networking</p>
+</body>
+</html>
